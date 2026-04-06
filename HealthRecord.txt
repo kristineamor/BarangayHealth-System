@@ -1,0 +1,38 @@
+package BarangayHealthSystem;
+
+public class HealthRecord {
+    private String recordId;
+    private String patientId;
+    private String date;
+    private String bloodPressure;
+    private String temperature;
+    private String weight;
+    private String notes;
+
+    public HealthRecord(String recordId, String patientId, String date, 
+                       String bloodPressure, String temperature, 
+                       String weight, String notes) {
+        this.recordId = recordId;
+        this.patientId = patientId;
+        this.date = date;
+        this.bloodPressure = bloodPressure;
+        this.temperature = temperature;
+        this.weight = weight;
+        this.notes = notes;
+    }
+
+    // Getters
+    public String getRecordId() { return recordId; }
+    public String getPatientId() { return patientId; }
+    public String getDate() { return date; }
+    public String getBloodPressure() { return bloodPressure; }
+    public String getTemperature() { return temperature; }
+    public String getWeight() { return weight; }
+    public String getNotes() { return notes; }
+
+    @Override
+    public String toString() {
+        return String.format("Record ID: %s | Patient: %s | Date: %s | BP: %s | Temp: %s°C | Weight: %skg",
+                           recordId, patientId, date, bloodPressure, temperature, weight);
+    }
+}

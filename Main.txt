@@ -1,0 +1,8 @@
+package BarangayHealthSystem;
+
+public class Main {
+    public static void main(String[] args) {
+        BarangayHealthSystem system = new BarangayHealthSystem();
+        system.run();
+    }
+}
